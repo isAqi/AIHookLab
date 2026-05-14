@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Bash(git commit *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(ls -la d:\\\\\\\\testAi)",
+      "Bash(ls -la d:\\\\\\\\testAi\\\\\\\\app)",
+      "Bash(cat d:\\\\\\\\testAi\\\\\\\\.gitignore)"
     ]
   },
   "enabledPlugins": {
